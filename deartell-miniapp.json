@@ -1,0 +1,8 @@
+{
+  "id": "mudra",
+  "name": "Mudra",
+  "version": "1.0.0",
+  "entryUrl": "https://infogiant.github.io/mudra/",
+  "iconUrl": "https://infogiant.github.io/mudra/icon.webp",
+  "orientation": "portrait"
+}

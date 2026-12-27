@@ -1,0 +1,25 @@
+Mudra — Easy GitHub Pages Upload Guide
+============================================
+
+Your files are already built and ready — you do NOT need to edit any JSON file.
+
+Step 1: Go to github.com and create a new PUBLIC repository named:
+        mudra
+
+Step 2: Open your new empty repository, click "uploading an existing file"
+        (or "Add file" -> "Upload files").
+
+Step 3: Unzip this download on your computer/phone and drag ALL files and
+        the "assets" folder inside directly onto GitHub. Then click "Commit changes".
+
+Step 4: On your GitHub repository, click "Settings" -> "Pages".
+        Under "Build and deployment":
+          - Source: Deploy from a branch
+          - Branch: main   |   Folder: / (root)
+        Click "Save".
+
+Step 5: Wait ~1 minute. Your mini app will be live at:
+        https://infogiant.github.io/mudra/
+
+Paste that link into deartell! Your icon is already set up automatically:
+        https://infogiant.github.io/mudra/icon.webp
